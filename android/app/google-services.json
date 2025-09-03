@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16577067553",
+    "project_id": "fairride-koronadal",
+    "storage_bucket": "fairride-koronadal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16577067553:android:ae3df7c2b1d174f1904160",
+        "android_client_info": {
+          "package_name": "com.fairride.koronadal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBarCKfhtsZX5Eu8-YzrNTimQWsArrfWdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
